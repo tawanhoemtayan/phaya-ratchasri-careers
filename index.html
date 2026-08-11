@@ -134,12 +134,20 @@
   .position-card .title{ font-weight:800; font-size:16px; margin-bottom:6px; }
   .position-card .meta{ font-size:13px; color:var(--text-secondary); }
   .position-card .meta span{ color:var(--accent); }
-  .position-card a{
-    flex-shrink:0; font-weight:800; font-size:12px; letter-spacing:0.8px; text-transform:uppercase;
-    color:var(--accent); text-decoration:none; border:1.5px solid var(--accent); padding:10px 18px; border-radius:3px;
-    transition:background .15s ease, color .15s ease;
+  .position-card .actions{ display:flex; gap:10px; flex-shrink:0; flex-wrap:wrap; }
+  .position-card .actions a{
+    font-weight:800; font-size:12px; letter-spacing:0.8px; text-transform:uppercase;
+    text-decoration:none; padding:10px 18px; border-radius:3px; white-space:nowrap;
+    transition:background .15s ease, color .15s ease, border-color .15s ease;
   }
-  .position-card a:hover{ background:var(--accent); color:#1c1b1a; }
+  .position-card .btn-outline{
+    color:var(--text-secondary); border:1.5px solid var(--border); background:transparent;
+  }
+  .position-card .btn-outline:hover{ border-color:var(--accent); color:var(--accent); }
+  .position-card .btn-fill{
+    color:var(--accent); border:1.5px solid var(--accent); background:transparent;
+  }
+  .position-card .btn-fill:hover{ background:var(--accent); color:#1c1b1a; }
 
   /* -------- Booking -------- */
   .booking{
@@ -169,7 +177,8 @@
   @media (max-width:640px){
     .stats{ grid-template-columns:1fr; }
     .position-card{ flex-direction:column; align-items:flex-start; }
-    .position-card a{ width:100%; text-align:center; }
+    .position-card .actions{ width:100%; }
+    .position-card .actions a{ flex:1; text-align:center; }
   }
 </style>
 </head>
@@ -202,7 +211,7 @@
     <div class="eyebrow">Careers &amp; Talent Acquisition</div>
     <h1>Join the <span class="accent-word">Pride</span></h1>
     <p class="lede">
-      Phaya Ratchasri is a marketing agency helping brands grow through strategic
+      Phaya Ratchasri is a Bangkok-based marketing agency helping brands grow through strategic
       and creative marketing &mdash; branding, social media, digital campaigns, SEO, and content
       creation. Join a team that moves fast, works closely with clients, and takes ownership of
       the work it delivers.
@@ -261,7 +270,10 @@
           <div class="title">Senior UX/UI Designer</div>
           <div class="meta">Bangkok, Thailand &middot; <span>Permanent</span></div>
         </div>
-        <a href="#booking">Apply &amp; Book Call</a>
+        <div class="actions">
+          <a class="btn-outline" href="jobs/senior-ux-ui-designer.html">View Details</a>
+          <a class="btn-fill" href="#booking">Apply &amp; Book Call</a>
+        </div>
       </div>
 
       <div class="position-card">
@@ -269,7 +281,10 @@
           <div class="title">Product Analyst</div>
           <div class="meta">Bangkok, Thailand &middot; <span>Permanent</span></div>
         </div>
-        <a href="#booking">Apply &amp; Book Call</a>
+        <div class="actions">
+          <a class="btn-outline" href="jobs/product-analyst.html">View Details</a>
+          <a class="btn-fill" href="#booking">Apply &amp; Book Call</a>
+        </div>
       </div>
 
       <div class="position-card">
@@ -277,7 +292,10 @@
           <div class="title">Project Management Officer</div>
           <div class="meta">Bangkok, Thailand &middot; <span>Permanent</span></div>
         </div>
-        <a href="#booking">Apply &amp; Book Call</a>
+        <div class="actions">
+          <a class="btn-outline" href="jobs/project-management-officer.html">View Details</a>
+          <a class="btn-fill" href="#booking">Apply &amp; Book Call</a>
+        </div>
       </div>
 
       <div class="position-card">
@@ -285,7 +303,10 @@
           <div class="title">Marketing Coordinator</div>
           <div class="meta">Bangkok, Thailand &middot; <span>Permanent</span></div>
         </div>
-        <a href="#booking">Apply &amp; Book Call</a>
+        <div class="actions">
+          <a class="btn-outline" href="jobs/marketing-coordinator.html">View Details</a>
+          <a class="btn-fill" href="#booking">Apply &amp; Book Call</a>
+        </div>
       </div>
 
       <div class="position-card">
@@ -293,7 +314,10 @@
           <div class="title">Social Media Manager</div>
           <div class="meta">Bangkok, Thailand &middot; <span>Permanent</span></div>
         </div>
-        <a href="#booking">Apply &amp; Book Call</a>
+        <div class="actions">
+          <a class="btn-outline" href="jobs/social-media-manager.html">View Details</a>
+          <a class="btn-fill" href="#booking">Apply &amp; Book Call</a>
+        </div>
       </div>
 
     </div>
